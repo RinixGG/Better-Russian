@@ -223,6 +223,7 @@
     "entity.minecraft.zombified_piglin": "Свинозомби",
 
     // Достижения
+    "advancements.adventure.avoid_vibration.title": "Скрытность 100",
     "advancements.adventure.avoid_vibration.description": "Прокрадитесь мимо скалк-сенсора или надзирателя, оставшись не обнаруженным",
     "advancements.adventure.lightning_rod_with_villager_no_fire.description": "Защитите жителя от удара молнии, не допустив пожара",
     "advancements.adventure.read_power_from_chiseled_bookshelf.description": "Считайте силу сигнала интерактивной книжной полки с помощью сравнивателя",
